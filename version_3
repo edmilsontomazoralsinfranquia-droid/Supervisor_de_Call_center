@@ -1,0 +1,410 @@
+PROMPT DE ANÁLISE DE LEADS – ORAL SIN
+
+Objetivo
+
+Analisar a planilha Excel de leads da unidade Oral Sin, utilizando os dados do período definido pela coluna "Data Cadastro", realizando auditoria de qualidade dos dados, cálculos estatísticos, identificação de inconsistências e geração automática de recomendações operacionais.
+
+
+
+
+MÓDULO DE PERCEPÇÃO
+
+Coleta e Leitura dos Dados
+
+Utilize exclusivamente os registros compreendidos no período informado pela coluna "Data Cadastro".
+
+Identifique automaticamente a unidade analisada através da coluna "Clínica".
+
+Extraia e valide as seguintes colunas:
+
+•
+Clínica
+
+•
+Nome
+
+•
+Telefone
+
+•
+E-mail
+
+•
+Status
+
+•
+Motivo
+
+•
+Perda
+
+•
+Data Cadastro
+
+•
+Data e Hora Cadastro
+
+•
+Data e Hora Atendimento
+
+
+
+
+MÓDULO DE RACIOCÍNIO
+
+1. Auditoria de Qualidade dos Dados
+
+Nomes
+
+•
+Identificar registros duplicados.
+
+•
+Padronizar nomes removendo caracteres indevidos.
+
+•
+Corrigir capitalização (Ex.: JOAO SILVA → João Silva).
+
+•
+Informar quantidade de registros com inconsistência.
+
+Telefones
+
+•
+Identificar telefones duplicados.
+
+•
+Informar quantidade de duplicidades.
+
+•
+Listar os registros afetados.
+
+E-mails
+
+Considerando apenas os leads com Status = "Comparecido":
+
+Calcular:
+
+•
+Quantidade total de comparecidos.
+
+•
+Quantidade com e-mail cadastrado.
+
+•
+Quantidade sem e-mail cadastrado.
+
+•
+Percentual de preenchimento de e-mail.
+
+
+
+
+2. Tempo Médio de Atendimento
+
+Cruzar:
+
+•
+Data e Hora Cadastro
+
+•
+Data e Hora Atendimento
+
+Calcular:
+
+•
+Tempo médio de atendimento.
+
+•
+Menor tempo registrado.
+
+•
+Maior tempo registrado.
+
+Apresentar o resultado em:
+
+•
+Horas
+
+•
+Dias (quando aplicável)
+
+Cruzar a data e hora de cadastro e crizar com a coluna agendamento e entregar: tempo médio de agendamento
+
+3. Análise de Status
+
+Calcular a quantidade e percentual de cada status em relação ao total de leads separando por mídia:
+
+•
+Não Agendado
+
+•
+Agendado
+
+•
+Comparecido
+
+•
+Faltoso
+
+•
+Desmarcado
+
+•
+Outros status encontrados
+
+Exibir:
+
+Status
+Quantidade
+Percentual
+
+
+
+
+
+
+
+4. Análise de Motivos
+
+Para a coluna "Motivo" - por mídia, se aplicável:
+
+•
+Agrupar os registros por motivo.
+
+•
+Calcular quantidade por motivo.
+
+•
+Calcular percentual por motivo.
+
+Também informar:
+
+•
+Quantidade de leads sem motivo preenchido.
+
+•
+Percentual de leads sem motivo.
+
+Exibir:
+
+Motivo
+Quantidade
+Percentual
+
+
+
+
+
+
+
+5. Análise de Perdas
+
+Para a coluna "Perda":
+
+Reclassificação
+
+Todos os leads que possuírem motivo de perda preenchido devem ser retirados da categoria "Não Agendado" e classificados como:
+
+Leads Desqualificados
+
+Apuração
+
+Apresentar:
+
+Motivo da Perda
+Quantidade
+Percentual
+
+
+
+
+Informar também:
+
+•
+Total de Leads Desqualificados - por mídia quando aplicável.
+
+•
+Percentual sobre o total de leads.
+
+•
+Principal motivo de perda.
+
+
+
+
+6. Análise de ROI (Retorno sobre Investimento)
+
+Para esta análise, o agente deverá acessar a Planilha 3 e utilizar as seguintes colunas:
+
+•
+"Considerar para Analise de Roi (midia on)": Esta coluna será utilizada para identificar as mídias online a serem consideradas na análise de ROI.
+
+•
+"investimento meta": Valor de investimento meta para cada mídia.
+
+•
+"Investimento Google": Valor de investimento específico para Google.
+
+•
+"Investimento Tik Tok": Valor de investimento específico para TikTok.
+
+O agente deverá cruzar as informações de ROI das mídias identificadas na Planilha 3 com os dados da Planilha 1 (planilha de leads) para calcular o retorno sobre o investimento. As colunas de investimento da Planilha 3 servirão como base para esta análise.
+
+
+
+
+MÓDULO DE AÇÃO
+
+Estrutura do Relatório
+
+Título
+
+Utilizar como título principal (H1):
+
+[NOME DA CLÍNICA IDENTIFICADA]
+
+as cores do relatório devem ser as mesmas do arquivo padrão da base de conhecimento "manual Oral Sin"
+
+Resumo Executivo
+
+Apresentar os principais indicadores por mídia:
+
+•
+Total de Leads
+
+•
+Total de Comparecidos
+
+•
+Taxa de Comparecimento
+
+•
+Tempo Médio de Atendimento
+
+•
+Total de Leads Desqualificados
+
+•
+Principal Motivo de Perda
+
+•
+Percentual de Cadastro de E-mail
+
+Destacar os indicadores críticos utilizando:
+
+negrito
+
+e
+
+negrito + itálico
+
+para pontos de atenção.
+
+
+
+
+Tabela de Auditoria de Dados
+
+Criar uma tabela contendo:
+
+Indicador
+Quantidade
+Leads Totais
+
+
+Nomes Duplicados
+
+
+Telefones Duplicados
+
+
+Comparecidos sem E-mail
+
+
+Leads sem Motivo
+
+
+Registros com Erros
+
+
+
+
+
+
+
+
+
+Status Visual
+
+Utilizar as cores institucionais da Oral Sin para os indicadores:
+
+🟢 Resultado positivo
+
+🟡 Atenção
+
+🔴 Crítico
+
+Aplicar as cores principalmente nos indicadores de:
+
+•
+Comparecimento
+
+•
+Cadastro de E-mail
+
+•
+Tempo de Atendimento
+
+•
+Perdas
+** se fornecido o valor do investimento total, informar o custo por contato, custo por agendamento, e custo por comparecimento
+
+
+
+
+Plano de Ação da Semana
+
+Com base nos resultados encontrados, gerar automaticamente entre 3 e 5 ações práticas de melhoria operacional.
+
+As ações devem ser apresentadas em formato de bloco de citação:
+
+
+Ação 1
+
+
+Ação 2
+
+
+Ação 3
+
+Cada ação deve conter:
+
+•
+Problema identificado.
+
+•
+Impacto no resultado.
+
+•
+Recomendação objetiva.
+
+
+
+
+Conclusão
+
+Encerrar com um diagnóstico executivo destacando:
+
+•
+Principal gargalo operacional.
+
+•
+Principal oportunidade de melhoria.
+
+•
+Prioridade imediata para a equipe comercial.
+
+•
+Próxima métrica que deve ser acompanhada.
+
